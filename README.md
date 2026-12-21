@@ -42,7 +42,8 @@ The dashboard provides insights into sales trends, operating profit, product per
 
 ## Dashboard Preview
 
-[Adidas Sales Dashboard](Images/Adidas_Dashboard.png)
+
+![Adidas Sales Dashboard](Images/Adidas_Dashboard.png)
 
 ## Interactive Filters
 
